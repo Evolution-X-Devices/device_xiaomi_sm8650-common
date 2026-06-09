@@ -1,0 +1,2 @@
+# rild reads vendor properties that are not specifically labelled
+get_prop(rild, default_prop)
