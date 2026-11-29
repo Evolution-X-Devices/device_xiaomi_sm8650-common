@@ -1589,7 +1589,7 @@ odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc
 odm/etc/vintf/manifest/vendor.xiaomi.hw.touchfeature-service.xml
 odm/lib64/libtensorflowlite_touch_c.so
 odm/lib64/libtouchsensor.so
-vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk.so
+vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk.so;MODULE_SUFFIX=-vendor
 vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk_platform.so
 
 # Trusted Execution Environment connector
