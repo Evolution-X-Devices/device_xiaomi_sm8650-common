@@ -514,6 +514,9 @@ PRODUCT_PACKAGES += \
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/sm8650-common/sm8650-common-vendor.mk)
 
+# Touchfeature
+$(call soong_config_set,xiaomi,disable_touchfeature_aidl,true)
+
 # Touchscreen
 PRODUCT_PACKAGES += \
     sensor-notifier
