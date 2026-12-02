@@ -351,7 +351,7 @@ $(call soong_config_set_bool,recovery,target_recovery_uses_qti_drm,true)
 
 # Sensors
 PRODUCT_PACKAGES += \
-    android.hardware.sensors-service.multihal \
+    android.hardware.sensors-service.xiaomi-multihal \
     sensors.dynamic_sensor_hal \
     sensors.xiaomi.v2
 
