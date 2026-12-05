@@ -1,14 +1,23 @@
 [
   {
-    "repository": "android_kernel_xiaomi_sm8650",
+    "repository": "vendor_xiaomi_sm8650-common",
+    "target_path": "vendor/xiaomi/sm8650-common"
+  },
+  {
+    "repository": "kernel_xiaomi_sm8650",
     "target_path": "kernel/xiaomi/sm8650"
   },
   {
-    "repository": "android_kernel_xiaomi_sm8650-devicetrees",
+    "repository": "kernel_xiaomi_sm8650-devicetrees",
     "target_path": "kernel/xiaomi/sm8650-devicetrees"
   },
   {
-    "repository": "android_kernel_xiaomi_sm8650-modules",
+    "repository": "kernel_xiaomi_sm8650-modules",
     "target_path": "kernel/xiaomi/sm8650-modules"
+  },
+  {
+    "repository": "hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "branch": "cnb-dolby"
   }
 ]
