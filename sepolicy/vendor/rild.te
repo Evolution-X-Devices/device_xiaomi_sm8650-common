@@ -1,2 +1,2 @@
-# rild reads vendor properties that are not specifically labelled
-get_prop(rild, default_prop)
+# rild: vendor props it needs are labelled explicitly elsewhere;
+# reading default_prop is a neverallow, do not add it back.
