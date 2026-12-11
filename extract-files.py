@@ -141,8 +141,6 @@ blob_fixups: blob_fixups_user_type = {
                 '_ZN7android18DisplayDumpManager8InitHidlEv',
             ],
         ),
-    'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
-        .add_line_if_missing('lseek: 1'),
     (
         'vendor/lib64/libVoiceSdk.so',
         'vendor/lib64/libcapiv2uvvendor.so',
