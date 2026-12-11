@@ -20,6 +20,7 @@ binder_call(system_app, vendor_hal_displayfeature_xiaomi_default)
 get_prop(system_app, vendor_thermal_normal_prop)
 allow system_app sysfs_thermal:dir search;
 allow system_app sysfs_thermal:file rw_file_perms;
+allow system_app sysfs_thermal:lnk_file read;
 
 # Surge T1
 allow system_app proc_modem_enhance:file w_file_perms;
