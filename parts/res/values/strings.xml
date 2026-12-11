@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2020-2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Power / Thermal Profile -->
+    <string name="powerprofile_title">Thermal Profile</string>
+    <string name="powerprofile_summary">Choose a stock thermal scenario profile</string>
+    <string name="powerprofile_default">Default</string>
+    <string name="powerprofile_battery">Battery Saver</string>
+    <string name="powerprofile_game">Game</string>
+    <string name="powerprofile_boost">Boost Mode</string>
+    <string name="powerprofile_ultimate">Ultimate (No Limits)</string>
+    <string name="powerprofile_unknown">Unknown</string>
+
+    <string name="powerprofile_footer">Profiles switch Xiaomi mi_thermald scenarios via thermal_message/sconfig.\n\n• Default (0): Stock balanced thermal policy\n• Battery Saver (1): Tighter CPU caps and Android Battery Saver\n• Game (19): Balanced gaming thermal limits\n• Boost Mode (18): Higher thermal ceiling for sustained gaming\n• Ultimate (6): Experimental no-limits profile — raises thermal limits; use only for short benchmarks</string>
+
+    <!-- Active High-Thermal Mode Notification -->
+    <string name="power_mode_channel_title">Thermal Profile Status</string>
+    <string name="boost_mode_notification">Boost thermal profile is active. Tap to change.</string>
+    <string name="ultimate_mode_notification">Ultimate (No Limits) thermal profile is active. Temperatures may rise; tap to change.</string>
+
+    <!-- Tile Disabled -->
+    <string name="power_tile_disabled_subtitle">Disabled</string>
+</resources>

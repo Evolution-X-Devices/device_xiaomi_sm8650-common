@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ListPreference
+        android:key="power_profile_pref"
+        android:title="@string/powerprofile_title"
+        android:summary="@string/powerprofile_summary"
+        android:entries="@array/power_profile_entries"
+        android:entryValues="@array/power_profile_values"
+        android:persistent="false" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="power_profile_footer"
+        android:title="@string/powerprofile_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>

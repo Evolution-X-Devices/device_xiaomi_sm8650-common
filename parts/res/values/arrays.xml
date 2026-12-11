@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Power profile. Values must match PowerProfileTileService.PowerProfile#getValue() -->
+    <string-array name="power_profile_entries">
+        <item>@string/powerprofile_default</item>
+        <item>@string/powerprofile_battery</item>
+        <item>@string/powerprofile_game</item>
+        <item>@string/powerprofile_boost</item>
+        <item>@string/powerprofile_ultimate</item>
+    </string-array>
+    <string-array name="power_profile_values">
+        <item>0</item>
+        <item>1</item>
+        <item>19</item>
+        <item>18</item>
+        <item>6</item>
+    </string-array>
+</resources>
