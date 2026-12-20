@@ -311,6 +311,7 @@ PRODUCT_PACKAGES += \
     NcmTetheringOverlay \
     SecureElementOverlayXiaomi \
     SettingsResXiaomi \
+    SystemUIOverlayXiaomi \
     TelephonyResCommon \
     WifiResCommon \
     WifiResTarget \
