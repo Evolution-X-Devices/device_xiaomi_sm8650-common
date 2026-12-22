@@ -882,6 +882,7 @@ vendor/lib64/vendor.qti.hardware.ListenSoundModel@1.0.so
 # Media
 odm/lib64/vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk.so
 system_ext/lib64/libmmosal.so
+system_ext/lib64/libmmparser_lite.so|ef94ae07ad3a8484540a55d6aad9dd7b3bd4b060
 vendor/bin/init.qti.media.sh
 vendor/bin/hw/vendor.qti.media.c2@1.0-service
 vendor/bin/hw/vendor.qti.media.c2audio@1.0-service
