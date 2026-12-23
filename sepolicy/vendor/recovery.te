@@ -1,2 +1,4 @@
-allow recovery device:dir create_dir_perms;
-allow recovery device:file { create_file_perms x_file_perms };
+recovery_only(`
+  allow recovery device:dir create_dir_perms;
+  allow recovery device:file { create_file_perms x_file_perms };
+')
