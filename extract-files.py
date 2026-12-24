@@ -94,12 +94,10 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .add_needed('libshim.so'),
     (
-        'vendor/etc/media_codecs_pinaepple.xml', 
-        'vendor/etc/media_codecs_pinaepple_vendor.xml'
+        'vendor/etc/media_codecs_pineapple.xml',
+        'vendor/etc/media_codecs_pineapple_vendor.xml',
     ): blob_fixup()
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video|vendor_audio).*\n', ''),
-    'vendor/etc/perf/perfconfigstore.xml': blob_fixup()
-        .regex_replace(r'(Name="vendor\.debug\.enable\.memperfd"\s+Value=")true"', r'\1false"'),
     'vendor/lib64/vendor.libdpmframework.so': blob_fixup()
         .add_needed('libhidlbase_shim.so')
         .add_needed('libbinder_shim.so'),
@@ -114,7 +112,7 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .add_needed('libbinder_shim.so'),
     (
-        'vendor/lib64/libaudioroute_ext.so',
+        'odm/lib64/libaudioroute_ext.so',
         'vendor/lib64/libar-pal.so',
         'vendor/lib64/libagm.so',
         'vendor/lib64/libkaraokepal.so',
@@ -125,11 +123,9 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libcodec2_shim.so'),
     (
         'vendor/lib64/libdpps.so',
-        'vendor/bin/poweropt-service',
         'odm/lib64/hw/displayfeature.default.so',
         'vendor/bin/qvrdatauploader',
         'vendor/lib64/libaudiocloudctrl.so',
-        'vendor/lib64/libpowercallback.so',
         'vendor/lib64/libpowercore.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
