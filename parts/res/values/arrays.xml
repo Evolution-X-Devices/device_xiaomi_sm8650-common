@@ -20,4 +20,14 @@
         <item>18</item>
         <item>6</item>
     </string-array>
+
+    <!-- Screen resolution -->
+    <string-array name="resolution_entries">
+        <item>@string/resolution_native</item>
+        <item>@string/resolution_fhd</item>
+    </string-array>
+    <string-array name="resolution_values" translatable="false">
+        <item>native</item>
+        <item>fhd</item>
+    </string-array>
 </resources>

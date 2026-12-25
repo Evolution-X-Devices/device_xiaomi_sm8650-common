@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ListPreference
+        android:key="resolution_pref"
+        android:title="@string/resolution_title"
+        android:entries="@array/resolution_entries"
+        android:entryValues="@array/resolution_values"
+        android:persistent="false"
+        app:useSimpleSummaryProvider="true" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="resolution_footer"
+        android:title="@string/resolution_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>

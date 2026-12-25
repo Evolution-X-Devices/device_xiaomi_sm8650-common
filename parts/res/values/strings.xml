@@ -25,4 +25,11 @@
 
     <!-- Tile Disabled -->
     <string name="power_tile_disabled_subtitle">Disabled</string>
+
+    <!-- Screen resolution -->
+    <string name="resolution_title">Screen resolution</string>
+    <string name="resolution_summary">Choose between WQHD+ and FHD+</string>
+    <string name="resolution_native">WQHD+ (native)</string>
+    <string name="resolution_fhd">FHD+</string>
+    <string name="resolution_footer">FHD+ may use less battery, WQHD+ is sharper. Switching may restart open apps.</string>
 </resources>
