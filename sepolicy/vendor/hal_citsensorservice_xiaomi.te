@@ -37,6 +37,7 @@ binder_use(vendor_hal_citsensorservice_xiaomi_server)
 binder_use(vendor_hal_citsensorservice_xiaomi_default)
 
 get_prop(vendor_hal_citsensorservice_xiaomi_default, vendor_displayfeature_prop)
+get_prop(vendor_hal_citsensorservice_xiaomi_default, vendor_qc_aon_prop)
 get_prop(vendor_hal_citsensorservice_xiaomi_default, vendor_sensors_prop)
 
 hal_server_domain(vendor_hal_citsensorservice_xiaomi_default, hal_graphics_composer)
