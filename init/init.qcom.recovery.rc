@@ -34,6 +34,7 @@ on early-init
     insmod /vendor/lib/modules/adsp_loader_dlkm.ko
 
 on init
+    write /sys/module/focaltech_touch/parameters/raw_mode 0
     write /sys/class/backlight/panel0-backlight/brightness 200
     setprop sys.usb.configfs 1
 
