@@ -39,3 +39,6 @@ genfscon sysfs "/devices/platform/soc/soc:fingerprint_goodix/wakeup"            
 genfscon sysfs "/devices/platform/soc/soc:jingshang_mdm/wakeup"                                   u:object_r:sysfs_wakeup:s0
 genfscon sysfs "/devices/platform/soc/soc:xiaomi_wifi_gpio/wakeup"                                u:object_r:sysfs_wakeup:s0
 genfscon sysfs "/devices/platform/synaptics_tcm.0/wakeup"                                         u:object_r:sysfs_wakeup:s0
+
+# Camera
+genfscon sysfs "/module/camera/parameters/cam_cci_io_protect" u:object_r:sysfs_camera_cci:s0

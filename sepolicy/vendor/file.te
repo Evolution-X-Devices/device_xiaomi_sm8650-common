@@ -53,3 +53,5 @@ type ufs_sysfs, fs_type, sysfs_type;
 # Wifi
 type vendor_mac_vendor_data_file, data_file_type, file_type, mlstrustedobject;
 
+# Camera
+type sysfs_camera_cci, fs_type, sysfs_type;
