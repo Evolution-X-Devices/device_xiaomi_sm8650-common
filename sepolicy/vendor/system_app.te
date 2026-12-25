@@ -23,4 +23,4 @@ allow system_app sysfs_thermal:file rw_file_perms;
 allow system_app sysfs_thermal:lnk_file read;
 
 # Surge T1
-allow system_app proc_modem_enhance:file w_file_perms;
+allow system_app proc_modem_enhance:file { getattr w_file_perms };
